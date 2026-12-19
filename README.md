@@ -2,7 +2,9 @@
 
 **English** · [한국어](README.ko.md)
 
-A local stdio MCP server for teams using **GitHub Enterprise**, with optional GitHub.com support. Run 13 Git tools against one existing clone. The server uses Node.js built-ins and the Git CLI. There is no npm install, web service or GitHub API key.
+A local stdio MCP server that gives an AI agent 13 Git tools for one existing clone. It is designed for **GitHub Enterprise** teams that already have an internal agent with stdio MCP support and restrict third-party package installation. It also supports GitHub.com.
+
+Run the single JavaScript file with Node.js and Git in the environment where the agent runs. No npm packages, separate web service or GitHub API key are required.
 
 **Read-only by default.** A clean cherry-pick creates a local commit when authorized. Resolving a conflict leaves changes for review. Push is always a separate call.
 

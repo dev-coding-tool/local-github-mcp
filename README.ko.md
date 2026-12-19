@@ -2,7 +2,9 @@
 
 [English](README.md) · **한국어**
 
-**GitHub Enterprise**와 GitHub.com에서 클론한 로컬 저장소 하나를 대상으로 Git 도구 13개를 제공하는 stdio MCP 서버입니다. Node.js 내장 모듈과 Git CLI로 동작합니다. npm 설치, 웹 서비스, GitHub API 키는 필요 없습니다.
+기존 로컬 클론 하나를 대상으로 AI 에이전트에 Git 도구 13개를 제공하는 stdio MCP 서버입니다. stdio MCP를 지원하는 사내 에이전트가 있고 외부 패키지 설치가 제한된 **GitHub Enterprise** 팀을 주 대상으로 하며, GitHub.com도 지원합니다.
+
+에이전트가 실행되는 환경에 Node.js와 Git이 있으면 JavaScript 파일 하나로 실행할 수 있습니다. npm 패키지, 별도 웹 서비스, GitHub API 키는 필요 없습니다.
 
 **기본 모드는 읽기 전용입니다.** 권한을 켠 뒤 충돌 없이 cherry-pick하면 로컬 커밋이 생성됩니다. 충돌을 해결한 경우에는 변경을 검토할 수 있도록 작업 트리에 남깁니다. Push는 별도 호출입니다.
 
